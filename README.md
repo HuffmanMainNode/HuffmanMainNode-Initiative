@@ -49,7 +49,7 @@ Token ownership does not grant equity in or ownership of HuffmanMainNode, GateSm
 
 ## Status
 
-The repositories are established. This initiative's public documentation is being initialized. Token deployment, creator purchases, treasury funding, and any financial activity are separate future actions and are not implied by the creation of this repository.
+The two public repositories are established and their baseline documentation is published. Content and link review remains in progress. Token deployment, creator purchases, treasury funding, and any financial activity are separate future actions and are not implied by the creation of this repository.
 
 ---
 [GateSmashers](https://github.com/HuffmanMainNode/GateSmashers) is the companion open-source movement.
