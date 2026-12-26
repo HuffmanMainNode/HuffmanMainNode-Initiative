@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "status": "verified-github-links-only",
+  "links": [
+    {
+      "label": "HuffmanMainNode Initiative repository",
+      "url": "https://github.com/HuffmanMainNode/HuffmanMainNode-Initiative",
+      "status": "verified"
+    },
+    {
+      "label": "GateSmashers repository",
+      "url": "https://github.com/HuffmanMainNode/GateSmashers",
+      "status": "verified"
+    },
+    {
+      "label": "HuffmanMainNode GitHub profile",
+      "url": "https://github.com/HuffmanMainNode",
+      "status": "verified"
+    }
+  ],
+  "note": "No token mint, trading page, Discord, Telegram, or X link is designated as an official token/community destination by this registry."
+}
