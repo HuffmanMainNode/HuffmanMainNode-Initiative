@@ -1,0 +1,55 @@
+# HuffmanMainNode Initiative
+
+**The official public record of the HuffmanMainNode account-tokenization initiative.**
+
+This repository documents the proposed relationship between the HuffmanMainNode creator identity, its independent development portfolio, associated on-chain projects, and the GateSmashers movement.
+
+## Purpose
+
+The initiative is intended to make the structure, boundaries, decisions, and verifiable records of this ecosystem publicly inspectable. It is a documentation and coordination record—not an offer of securities, a promise of returns, or a claim that the account, repositories, intellectual property, or future income are owned by token holders.
+
+## Project map
+
+- **HuffmanMainNode Initiative:** this repository; the official record for the account-tokenization plan.
+- **GateSmashers:** [independent open-source movement and build program](https://github.com/HuffmanMainNode/GateSmashers).
+- **HuffmanMainNode GitHub profile:** [creator identity](https://github.com/HuffmanMainNode).
+
+The two projects are related but independent. Each has its own scope, documentation, and proposed token concept. Neither depends on the other.
+
+## Token status
+
+**No token deployment is recorded as complete here.** No mint address, ticker, supply, allocation, creator wallet, treasury wallet, or final authority configuration is being represented as verified by this repository. Any future deployment must be documented with independently verifiable on-chain references.
+
+The proposed initial venue is Pump.fun on Solana, subject to a fresh review of platform rules, fees, configuration, legal considerations, and wallet security before any deployment.
+
+## What token ownership does not mean
+
+Token ownership does not grant equity in or ownership of HuffmanMainNode, GateSmashers, GitHub accounts, repositories, source code, intellectual property, operating revenue, or future labor. It does not guarantee access, governance rights, liquidity, appreciation, or financial return. Software access and contribution do not require token ownership.
+
+## Operating principles
+
+- Publish verifiable facts; label plans and unknowns accurately.
+- Keep the two project identities and any future treasuries separate.
+- Do not manufacture volume, engagement, demand, or performance claims.
+- Do not promise dividends, buybacks, price floors, or guaranteed rewards.
+- Never request or publish wallet seed phrases, private keys, or recovery codes.
+- Keep software licensing and maintainer authority with each project's actual owners.
+- Preserve a clear record of material changes and deployment evidence.
+
+## Repository guide
+
+- [Initiative charter](CHARTER.md)
+- [Project relationship and boundaries](PROJECT-RELATIONSHIPS.md)
+- [Token purpose and status](TOKEN/PURPOSE.md)
+- [Risk disclosures](TOKEN/RISK-DISCLOSURES.md)
+- [Deployment record](TOKEN/DEPLOYMENT-RECORD.md)
+- [Governance](GOVERNANCE.md)
+- [Security](SECURITY.md)
+- [Public registry](REGISTRY/README.md)
+
+## Status
+
+The repositories are established. This initiative's public documentation is being initialized. Token deployment, creator purchases, treasury funding, and any financial activity are separate future actions and are not implied by the creation of this repository.
+
+---
+[GateSmashers](https://github.com/HuffmanMainNode/GateSmashers) is the companion open-source movement.
