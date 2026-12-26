@@ -53,3 +53,17 @@ The repositories are established. This initiative's public documentation is bein
 
 ---
 [GateSmashers](https://github.com/HuffmanMainNode/GateSmashers) is the companion open-source movement.
+
+## Documentation map
+
+| Area | Document |
+|---|---|
+| Mandate and boundaries | [Charter](CHARTER.md) · [Project relationships](PROJECT-RELATIONSHIPS.md) · [Glossary](docs/ECOSYSTEM-GLOSSARY.md) |
+| Token design | [Purpose](TOKEN/PURPOSE.md) · [Architecture](TOKEN/ARCHITECTURE.md) · [FAQ](TOKEN/FAQ.md) · [Allocation template](TOKEN/ALLOCATION-TEMPLATE.md) |
+| Deployment | [Pre-deployment checklist](TOKEN/PREDEPLOYMENT-CHECKLIST.md) · [Launch runbook](TOKEN/LAUNCH-OPERATIONS.md) · [Deployment record](TOKEN/DEPLOYMENT-RECORD.md) |
+| Custody and reporting | [Wallet and treasury policy](WALLET-AND-TREASURY-POLICY.md) · [Wallet disclosure template](WALLET-DISCLOSURE-TEMPLATE.md) · [Transparency](TRANSPARENCY.md) |
+| Governance | [Decision log](GOVERNANCE/DECISION-LOG.md) · [Change process](GOVERNANCE/CHANGE-PROCESS.md) |
+| Risk and security | [Risk disclosures](TOKEN/RISK-DISCLOSURES.md) · [Threat model](SECURITY/THREAT-MODEL.md) · [Incident response](OPERATIONS/INCIDENT-RESPONSE.md) |
+| Legal and reuse | [Legal review gate](LEGAL/REVIEW-GATE.md) · [License status](LICENSE-STATUS.md) |
+| Operations | [Verification procedure](OPERATIONS/VERIFICATION-PROCEDURE.md) · [Public communications](docs/PUBLIC-COMMUNICATIONS.md) · [Roadmap](ROADMAP.md) |
+| Participation | [Contributing](CONTRIBUTING.md) · [Security policy](SECURITY.md) |
