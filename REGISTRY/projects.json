@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "status": "initial",
+  "projects": [
+    {
+      "id": "huffmanmainnode-initiative",
+      "name": "HuffmanMainNode Initiative",
+      "repository": "https://github.com/HuffmanMainNode/HuffmanMainNode-Initiative",
+      "role": "Official public record of the account-tokenization initiative",
+      "status": "active-documentation"
+    },
+    {
+      "id": "gatesmashers",
+      "name": "GateSmashers",
+      "repository": "https://github.com/HuffmanMainNode/GateSmashers",
+      "role": "Independent open-source movement and build program",
+      "status": "active-documentation"
+    }
+  ]
+}
