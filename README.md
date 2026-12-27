@@ -38,6 +38,8 @@ Token ownership does not grant equity in or ownership of HuffmanMainNode, GateSm
 
 ## Repository guide
 
+- [Why HuffmanMainNode exists](WHY-HUFFMANMAINNODE.md)
+- [90-day execution plan](ROADMAP-90-DAY.md)
 - [Initiative charter](CHARTER.md)
 - [Project relationship and boundaries](PROJECT-RELATIONSHIPS.md)
 - [Token purpose and status](TOKEN/PURPOSE.md)
@@ -52,6 +54,7 @@ Token ownership does not grant equity in or ownership of HuffmanMainNode, GateSm
 The two public repositories are established and their baseline documentation is published. Content and link review remains in progress. Token deployment, creator purchases, treasury funding, and any financial activity are separate future actions and are not implied by the creation of this repository.
 
 ---
+
 [GateSmashers](https://github.com/HuffmanMainNode/GateSmashers) is the companion open-source movement.
 
 ## Documentation map
