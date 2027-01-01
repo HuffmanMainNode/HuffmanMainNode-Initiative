@@ -13,6 +13,7 @@ The initiative is intended to make the structure, boundaries, decisions, and ver
 - **HuffmanMainNode Initiative:** this repository; the official record for the account-tokenization plan.
 - **GateSmashers:** [independent open-source movement and build program](https://github.com/HuffmanMainNode/GateSmashers).
 - **HuffmanMainNode GitHub profile:** [creator identity](https://github.com/HuffmanMainNode).
+- **2027 public engineering portfolio:** [HUFFMANMAINNODE-2027](https://github.com/HuffmanMainNode/HUFFMANMAINNODE-2027), which tracks the broader technical projects separately from this initiative.
 
 The two projects are related but independent. Each has its own scope, documentation, and proposed token concept. Neither depends on the other.
 
